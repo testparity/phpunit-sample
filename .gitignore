@@ -1,3 +1,4 @@
 .parity/
+code/.phpunit.result.cache
 code/vendor/
 parity-result.json
